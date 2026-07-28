@@ -35,4 +35,4 @@ st.sidebar.markdown("Artificial Intelligence Developer and student at the Univer
 st.sidebar.markdown("---")
 st.sidebar.markdown("**Available for Freelance & AI Consulting**")
 st.sidebar.markdown("[Connect on LinkedIn](https://www.linkedin.com/in/your-profile-link/)")
-st.sidebar.markdown("[GitHub](https://github.com/Muhammad-Hamza-Imran-AI-166)")
+st.sidebar.markdown("[view GitHub profile](https://github.com/Muhammad-Hamza-Imran-AI-166)")
