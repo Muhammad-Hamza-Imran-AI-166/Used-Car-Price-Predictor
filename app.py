@@ -27,3 +27,12 @@ if st.button("Predict Price"):
     predicted_price = np.dot(input_scaled, weights) + bias
     
     st.success(f"The estimated price of this car is: PKR {predicted_price:,.2f}")
+
+# --- Professional Contact Sidebar ---
+st.sidebar.markdown("### About the Developer")
+st.sidebar.markdown("Built by **Muhammad Hamza Imran**")
+st.sidebar.markdown("Artificial Intelligence Developer and student at the University of Engineering and Technology, Lahore.")
+st.sidebar.markdown("---")
+st.sidebar.markdown("**Available for Freelance & AI Consulting**")
+st.sidebar.markdown("[Connect on LinkedIn](https://www.linkedin.com/in/your-profile-link/)")
+st.sidebar.markdown("[GitHub](https://github.com/Muhammad-Hamza-Imran-AI-166)")
